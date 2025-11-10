@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joke Generator</title>
+    <style>
+        body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, lavender, #c8a2c8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  color: #4b2e83;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+#show {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  min-height: 100px;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #333;
+  transition: all 0.3s ease-in-out;
+}
+
+
+
+button {
+  margin-top: 20px;
+  background-color: #9370db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Joke Generator</h1>
+<div id="show"></div>
+<button onclick="joke()" id="Jok"> see a Joke</button>
+    <script src="app.js"></script>
+</body>
+</html>
